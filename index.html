@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buscador de clubes, deportes y actividades</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="card" aria-label="Buscador">
+      <form class="search" id="searchForm" role="search" autocomplete="off">
+        <div class="search__border">
+          <div class="search__inner">
+            <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/>
+            </svg>
+            <label for="q" class="sr-only">Buscar</label>
+            <input id="q" type="text" placeholder="Busca por club, deporte o actividad">
+            <button type="submit" class="bolt" id="bolt" aria-label="Búsqueda rápida">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l9-12h-6.5z"/></svg>
+              <span class="bolt__ring"></span>
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <div class="tabs" id="tabs" role="tablist" aria-label="Categoría">
+        <button class="tab" role="tab" aria-selected="false" data-cat="clubes">Clubes</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="deportes">Deportes</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="actividades">Actividades</button>
+      </div>
+
+      <div class="results" id="results" aria-live="polite">
+        <ul id="list"></ul>
+      </div>
+    </section>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>
